@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>KnisPhoto サポート / Support</title><link rel="stylesheet" href="../style.css"></head>
+<body><main>
+<nav><a href="../">Knis Apps</a> › KnisPhoto</nav>
+<h1>KnisPhoto サポート</h1>
+<p class="lead">iOS / iPadOS 向けのアルバムアプリ(写真をアルバムにまとめる・シークレット・言葉で探す・自分の SFTP サーバーへバックアップ)</p>
+
+<div class="card"><strong>入手</strong><br>App Store での配信準備中です(iOS / iPadOS 18 以降、無料)。
+このアプリは非公開配信のため App Store の検索には表示されません。公開後はこのページのリンクから入手してください。</div>
+
+<h2>お問い合わせ</h2>
+<p>不具合の報告・ご質問・ご要望は <a href="mailto:knishis.dev@gmail.com">knishis.dev@gmail.com</a> までお送りください。
+ご利用の機種、OS バージョン、写真のおおよその枚数、バックアップの場合はサーバーの種類(NAS の機種や OS)を添えていただくと調査がスムーズです。</p>
+
+<h2>よくある質問</h2>
+<div class="card"><strong>写真アプリの写真やアルバムは変わりますか</strong><br>
+変わりません。KnisPhoto のアルバムは KnisPhoto の中だけのものです。アルバムから外しても、写真そのものは消えません。
+KnisPhoto が iPhone の写真を消すことはありません。</div>
+<div class="card"><strong>シークレットの写真は、写真アプリからも隠れますか</strong><br>
+いいえ。シークレットは KnisPhoto の中だけの仕組みです。Face ID などで開くまで KnisPhoto の一覧と検索に出なくなりますが、写真アプリからは今までどおり見えます。</div>
+<div class="card"><strong>ジャンルや検索に写真が出てきません</strong><br>
+写っているものの見分けは、アプリを開いている間に、新しい写真から順に進みます。進み具合は「設定」の「見分け」で見られます。
+枚数が多いと、最初は時間がかかります。ジャンルが違っていたら、写真の「i」から手で直せます。</div>
+<div class="card"><strong>見分けのために、写真をどこかへ送っていますか</strong><br>
+送っていません。見分けと検索は、すべて端末の中で行います。</div>
+<div class="card"><strong>バックアップには何が要りますか</strong><br>
+SFTP でつなげるサーバー(自宅の NAS やパソコンなど)を、ご自分で用意してください。開発者が運営するサーバーはありません。
+ログインは、パスワードか、アプリの中で作る鍵が使えます。鍵のときは、出てきた公開鍵(1 行)をサーバーの <code>~/.ssh/authorized_keys</code> に足します。</div>
+<div class="card"><strong>バックアップが途中で止まります</strong><br>
+送るのは、アプリを開いている間だけです(送っている間は画面が消えないようにしています)。止まっても、次に「今すぐ送る」を押すと続きから送ります。
+「モバイル通信では送らない」がオンのときは、Wi-Fi につながっている間だけ送ります。</div>
+<div class="card"><strong>サーバーには、どんな形で置かれますか</strong><br>
+原本のまま、<code>2026/11/20261124_093015_IMG_1234.HEIC</code> のように「年 / 月」のフォルダか、アルバムの名前のフォルダに置きます。
+どの写真がどのアルバムに入っているかは <code>knisphoto-manifest.json</code> に書き出します。シークレットの写真は送りません。</div>
+<div class="card"><strong>「サーバーの鍵が変わっています」と出ました</strong><br>
+前につないだときと、サーバーの鍵(指紋)が違います。サーバーを入れ直した覚えが無ければ、つながないでください。</div>
+
+<hr>
+<h1>KnisPhoto Support</h1>
+<p class="lead">Photo album app for iOS and iPadOS: group photos into albums, hide secret albums, search by words, back up to your own SFTP server</p>
+<div class="card"><strong>Download</strong><br>App Store release is being prepared (iOS / iPadOS 18 or later, free). The app is distributed as an unlisted app, so it does not appear in App Store search.</div>
+<h2>Contact</h2>
+<p>For bug reports, questions, or feature requests, email <a href="mailto:knishis.dev@gmail.com">knishis.dev@gmail.com</a>.
+Please include your device model, OS version, roughly how many photos you have and, for backup issues, the kind of server.</p>
+<h2>FAQ</h2>
+<div class="card"><strong>Does the app change my photo library?</strong><br>
+No. Albums exist only inside KnisPhoto, and the app never deletes or edits photos in your library.</div>
+<div class="card"><strong>Are secret photos hidden in the Photos app too?</strong><br>
+No. Secret albums are hidden only inside KnisPhoto until you authenticate. They remain visible in the Photos app.</div>
+<div class="card"><strong>Are my photos sent anywhere to be recognized?</strong><br>
+No. Recognition and search run entirely on your device.</div>
+<div class="card"><strong>What do I need for backup?</strong><br>
+Your own server reachable over SFTP (a home NAS or a computer). The developer operates no server. You can log in with a password or with a key generated in the app; add the public key shown to <code>~/.ssh/authorized_keys</code> on the server.</div>
+<div class="card"><strong>Backup stops midway</strong><br>
+Backup runs only while the app is open. Tap "今すぐ送る" again and it continues where it left off.</div>
+<footer>© Kazuyuki Nishisaka</footer>
+</main></body></html>
