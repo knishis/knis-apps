@@ -1,5 +1,5 @@
 {
-  "latest": "0.2.0",
+  "latest": "0.3.0",
   "url": "https://apps.apple.com/app/kniscamera/id6839869616",
-  "notes": "初回リリース。"
+  "notes": "連射モードを追加しました(3 秒 / 2 秒 / 1 秒に 1 枚、1 秒に 2〜5 枚)。"
 }
