@@ -1,5 +1,5 @@
 {
-  "latest": "0.2.0",
-  "url": "https://knishis.github.io/knis-apps/knismusic/",
-  "notes": "初回リリース。"
+  "latest": "0.3.0",
+  "url": "https://apps.apple.com/app/knismusic/id6838715761",
+  "notes": "mp3 などの音楽ファイルを取り込んで再生できるようになりました。再生の速さを 0.5 倍から 2 倍まで選べるようになりました。"
 }
