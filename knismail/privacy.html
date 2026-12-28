@@ -5,7 +5,7 @@
 <body><main>
 <nav><a href="../">Knis Apps</a> › <a href="./">KnisMail</a> › Privacy</nav>
 <h1>KnisMail プライバシーポリシー</h1>
-<p class="lead">最終更新日: 2026年11月22日</p>
+<p class="lead">最終更新日: 2026年12月29日</p>
 
 <p>KnisMail(以下「本アプリ」)は、Kazuyuki Nishisaka(以下「開発者」)が提供する iOS / iPadOS 向けのメールアプリです。</p>
 
@@ -18,6 +18,7 @@
 <li>登録したアカウントの情報(用途名、メールアドレス、ログイン名、接続先サーバー、色)</li>
 <li>アカウントのパスワード(iOS のキーチェーンに保存。この端末でのみ読み出せ、iCloud では同期されません)</li>
 <li>ロックや既読の扱いなどの設定</li>
+<li>Google へのサインイン情報(「Gmail の転送設定」で Google にサインインした場合だけ。iOS のキーチェーンに保存。この端末でのみ読み出せ、iCloud では同期されません)</li>
 </ul>
 <p>メールの本文や添付ファイルは端末に保存しません。開くたびにメールサーバーから取得し、添付ファイルをプレビューするときの一時ファイルは、画面を閉じたとき・ロックしたとき・次の起動時に削除します。</p>
 <p>これらはアプリを削除すると端末から消去されます。</p>
@@ -27,9 +28,21 @@
 <ul>
 <li>利用者が登録したメールサーバー(IMAP / SMTP)との暗号化通信。メールの取り扱いは、各メールサービスのプライバシーポリシーに従います。</li>
 <li>HTML メールに含まれる画像の取得。初期設定では行わず、利用者が表示を選んだときだけ画像の配信元へ接続します。</li>
+<li>Google(Gmail API)との暗号化通信。「Gmail の転送設定」で利用者が Google にサインインした場合だけ行います(下の「Google のユーザーデータ」を参照)。</li>
 <li>起動時の更新確認。開発者のサポートサイト(GitHub Pages)から、公開中のバージョン番号を書いた小さなファイルを取得します。端末や利用者を識別する情報は送信しません。</li>
 </ul>
 <p>本アプリは通知を使わず、バックグラウンドでの受信も行いません。</p>
+
+<h2>Google のユーザーデータ</h2>
+<p>「Gmail の転送設定」は使っても使わなくてもよい機能です。使う場合、利用者は Google のサインイン画面で本アプリに許可を与えます。</p>
+<ul>
+<li><strong>取得するデータ</strong>: Gmail の設定のうち、自動転送の状態、登録済みの転送先アドレス、フィルタ(条件と転送先)。求める権限は「Gmail の設定の表示・編集」(gmail.settings.basic)ですが、本アプリは読み取りだけを行い、設定を変更しません。メールの本文を Gmail API で読むことはありません。</li>
+<li><strong>使いみち</strong>: 転送の状況を端末の画面に表示するためだけに使います。</li>
+<li><strong>保存</strong>: 取得した設定は保存せず、画面を開くたびに Google から取得します。サインインを保つための情報(更新トークン)は iOS のキーチェーンにだけ保存します。</li>
+<li><strong>共有</strong>: 開発者にも第三者にも送信・共有しません。本アプリは端末から Google へ直接接続します。広告や、AI・機械学習モデルの学習に使うこともありません。</li>
+<li><strong>削除</strong>: アプリ内の「Google からサインアウト」、アカウントの削除、アプリの削除のいずれかで、端末内のサインイン情報は消えます。許可そのものは <a href="https://myaccount.google.com/permissions">Google アカウントの「サードパーティ製のアプリとサービス」</a>からいつでも取り消せます。</li>
+</ul>
+<p>本アプリによる Google API から受け取った情報の使用は、限定的使用の要件を含め、<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータに関するポリシー</a>に従います。</p>
 
 <h2>権限</h2>
 <p><strong>Face ID</strong>: アプリのロックを解除するために使用します。認証は iOS が行い、本アプリが顔や指紋の情報を受け取ることはありません。</p>
@@ -48,7 +61,7 @@
 
 <hr>
 <h1>KnisMail Privacy Policy</h1>
-<p class="lead">Last updated: November 22, 2026</p>
+<p class="lead">Last updated: December 29, 2026</p>
 
 <p>KnisMail ("the App") is a mail client for iOS and iPadOS provided by Kazuyuki Nishisaka ("the Developer").</p>
 
@@ -60,6 +73,7 @@
 <li>Registered accounts (label, mail address, login name, server settings, color)</li>
 <li>Account passwords (stored in the iOS keychain, readable on this device only, not synced with iCloud)</li>
 <li>Preferences such as the lock and read-status settings</li>
+<li>Google sign-in information (only if you sign in with Google for "Gmail forwarding settings"; stored in the iOS keychain, readable on this device only, not synced with iCloud)</li>
 </ul>
 <p>Mail bodies and attachments are not stored on the device. They are fetched from the mail server each time; temporary files created to preview an attachment are deleted when the screen is closed, when the App is locked, and at the next launch.</p>
 <p>This information is removed when you delete the App.</p>
@@ -68,9 +82,21 @@
 <ul>
 <li>Encrypted connections to the mail servers (IMAP / SMTP) you register; handling of your mail follows each mail service's privacy policy.</li>
 <li>Remote images in HTML mail. They are blocked by default and are fetched from their origin only when you choose to show them.</li>
+<li>Encrypted connections to Google (Gmail API), only if you sign in with Google for "Gmail forwarding settings" (see "Google User Data" below).</li>
 <li>An update check at launch, which fetches a small file containing the published version number from the Developer's support site (GitHub Pages). No information identifying you or your device is sent.</li>
 </ul>
 <p>The App does not use notifications and does not fetch mail in the background.</p>
+
+<h2>Google User Data</h2>
+<p>"Gmail forwarding settings" is an optional feature. To use it, you grant the App access on Google's sign-in screen.</p>
+<ul>
+<li><strong>Data accessed</strong>: from your Gmail settings, the automatic forwarding status, the registered forwarding addresses, and your filters (criteria and forwarding destination). The requested permission is "See, edit, create, or change your email settings and filters in Gmail" (gmail.settings.basic), but the App only reads these settings and never changes them. The App does not read mail content through the Gmail API.</li>
+<li><strong>Use</strong>: only to show the forwarding status on your device's screen.</li>
+<li><strong>Storage</strong>: the settings are not stored; they are fetched from Google each time the screen is opened. The information needed to stay signed in (a refresh token) is stored only in the iOS keychain.</li>
+<li><strong>Sharing</strong>: nothing is sent to or shared with the Developer or any third party. The App connects from your device directly to Google. The data is not used for advertising or to train AI or machine-learning models.</li>
+<li><strong>Deletion</strong>: the sign-in information on the device is removed when you choose "Sign out of Google" in the App, delete the account, or delete the App. You can revoke the permission itself at any time under <a href="https://myaccount.google.com/permissions">Third-party apps &amp; services</a> in your Google Account.</li>
+</ul>
+<p>The App's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
 <h2>Permissions</h2>
 <p><strong>Face ID</strong>: used to unlock the App. Authentication is performed by iOS; the App never receives face or fingerprint data.</p>
