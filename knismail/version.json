@@ -1,5 +1,5 @@
 {
-  "latest": "0.1.0",
+  "latest": "0.3.0",
   "url": "https://apps.apple.com/app/knismail/id6837937549",
-  "notes": "初回リリース。"
+  "notes": "迷惑メールフォルダ、アカウントの並び替えと色の振り直し、Gmail の転送設定の確認。"
 }
